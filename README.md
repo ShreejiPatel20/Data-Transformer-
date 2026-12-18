@@ -355,9 +355,3 @@ FROM Employees;
 | Conditional logic| `CASE WHEN ... THEN ... ELSE ... END`                      |
 
 ---
-
-## Author
-
-**Shreeji Patel** – B.Tech (AI & ML), GLS University
-
-## License

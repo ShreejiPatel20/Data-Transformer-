@@ -361,5 +361,3 @@ FROM Employees;
 **Shreeji Patel** – B.Tech (AI & ML), GLS University
 
 ## License
-
-This project is open source and available under the [MIT License](LICENSE).
